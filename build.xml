@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="GitHubActionsLab-Rizwan" default="run" basedir=".">
+    <target name="clean">
+        <delete dir="build"/>
+    </target>
+
+    <target name="compile">
+        <mkdir dir="build/classes"/>
+        <javac srcdir="src" destdir="build/classes" includeantruntime="false"/>
+    </target>
+
+    <target name="run" depends="compile">
+        <java classname="Main" classpath="build/classes" fork="true"/>
+    </target>
+</project>
