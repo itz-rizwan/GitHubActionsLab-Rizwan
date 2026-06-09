@@ -37,5 +37,3 @@ These jobs do not use `needs`, so GitHub Actions can run them in parallel when a
 ## Challenges Faced
 
 The main challenge was making sure the first workflow ran in the correct order while the second workflow stayed independent. This was solved by using `needs` only in the dependent jobs workflow and leaving it out of the multi-platform workflow.
-
-Testing the pull request workflow.
